@@ -15,7 +15,6 @@ public class StudentVote {
 
         // Checking voting eligibility
         for(int i = 0; i < ages.length; i++) {
-
             if(ages[i] < 0) {
                 System.out.println("Invalid age");
             }
@@ -25,9 +24,7 @@ public class StudentVote {
             else {
                 System.out.println("The student with age " + ages[i] + " cannot vote.");
             }
-
         }
-
         sc.close();
     }
 }
